@@ -1,7 +1,2 @@
-Drive by wire installation
-- Ordering OSCC Boards
-- Bench testing
-- Cabling Harnesses
--- Throttle
--- Brake
--- Steering
+* Drive by wire installation
+    * [Ordering OSCC Boards](https://github.com/frk2/opencaret/wiki/Drive-by-wire-installation:-OSCC-boards-and-components)
