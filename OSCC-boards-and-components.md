@@ -1,2 +1,6 @@
 ## Getting the boards made
-I used Macrofab for this since soldering tiny SMD components is exceptionally hard :)
+I used Macrofab for this since soldering tiny SMD components is exceptionally hard :) You can literally upload the brd files to macrofab and all you have to do is hunt for the right components. I'll make the BOM I used (which worked) available. 
+
+Since im impatient I chose macrofab to do the hard stuff (SMD) and did all the through hole soldering myself since that cuts down lead time from 30 days to 10 days. 
+
+Use the sidebar to get to the exact board for more details. 
