@@ -1,1 +1,1 @@
-Use the sidebar to get to the right place!
+This process currently is only guaranteed to work on the Kia soul EV but can be extended to any other car that have throttle by wire (all new cars), brake by wire (some cars, most hybrids) and EPS (most new cars). Proceed at your own risk.
