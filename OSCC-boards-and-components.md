@@ -4,3 +4,5 @@ I used Macrofab for this since soldering tiny SMD components is exceptionally ha
 Since im impatient I chose macrofab to do the hard stuff (SMD) and did all the through hole soldering myself since that cuts down lead time from 30 days to 10 days. 
 
 Use the sidebar to get to the exact board for more details. 
+
+![The end result](https://github.com/frk2/opencaret/raw/gh-pages/img/OSCCBoards.jpg)
