@@ -6,3 +6,5 @@ Since im impatient I chose macrofab to do the hard stuff (SMD) and did all the t
 Use the sidebar to get to the exact board for more details. 
 
 ![The end result](https://github.com/frk2/opencaret/raw/gh-pages/img/OSCCBoards.jpg)
+
+As you can tell the boards are still missing some components. I chose to hand solder the easy stuff since that made macrofab ship them faster. If you are more patient - I highly suggest you let macrofab do everything 💯 
