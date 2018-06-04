@@ -20,6 +20,13 @@ The Y-Connector you make needs to look like this:
 
 ![Y connector](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/throttle_module/throttle_diagram.png)
 
+Note: On my 2016 Kia Soul EV the color of the wiring no longer matches, but the pinout is the same.
+
 ## Bench testing
+The accelerator pedal is very easy to simply remove from the car. I would recommend you do this since its super simple to bench test this one pedal and get used to how things are.
+
+![Bench testing the throttle](https://raw.githubusercontent.com/frk2/opencaret/gh-pages/img/ThrottleY.jpg)
+
+Heres the tricky part when trying to test this setup: The APS needs a 5V source to operate. The OSCC boards have a voltage regulator which provides the arduino 5v (from 12v). The simplest way to get this while sharing GND with your throttle board is to solder a wire to the 5V pinout on the arduino pin header. Use this and the GND on the phoenix connectors to feed in power to the 4 pins of the APS. Connect the other 2 pins to throttle. There are two separate high and low voltage pins make sure you connect them correctly (and remember the color coding on the OSCC wiki diagrams is incorrect for atleast some cars!)
 
 ## Deployment
