@@ -6,7 +6,7 @@ This wiki assumes you are familiar with everything detailed on the [OSCC Wiki](h
 [All Board BOMS](https://docs.google.com/spreadsheets/d/17XYKf66g3194c76FXC2jgOLxLVx6NxTcLJDDG6sa3j4/edit#gid=120139621)
 
 ## Cable harness
-Ballenger failed me here! The weird connector going into the MDPS (motor driven power steering) ecu is 100% proprietary but one COULD order the other end of the connector which goes into the steering unit/torque sensors. Hwoever the moq for the connector is 1000 pcs - So maybe in the future we can order that connector and save the steering connector harness. Till then, im gonna to show you some factory wireness surgery. Not for the faint of heart! 😄
+Ballenger failed me here! The weird connector going into the MDPS (motor driven power steering) ecu is 100% proprietary but one COULD order the other end of the connector which goes into the steering unit/torque sensors. However the moq for the connector is 1000 pcs - So maybe in the future we can order that connector and save the steering connector harness. Till then, we gotta do some factory harness surgery. Not for the faint of heart! 😄
 
 ![Steering wiring spliced](https://raw.githubusercontent.com/frk2/opencaret/gh-pages/img/SteeringYSplicecon.jpg)
 
