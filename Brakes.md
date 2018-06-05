@@ -33,6 +33,7 @@ Wire up your Y connector using the brake part of this schematic (had to dig this
 The color coding for the brake DID match the one on my kia soul, so thats another way to check you have wired everything correctly.
 
 ## Bench testing
-Brakes are hard to bench test but the theory of operation is principally the same as throttle. WIP
+Brakes are hard to bench test but the theory of operation is principally the same as throttle. I tested this in the car since taking the brake pedal out is quite a bit of work (i tried!). So hook the pedal up to the oscc and provide it 5V and GND using the board and it should come to life. You should be able to use joystick commander to send a 'enable' to the brake and it should click. I then measured the output voltages on the board to make sure they correspond to what the brake pedal outputs. These voltage ranges are documented on the OSCC wiki for reference.
 
 ## Deployment
+Same as throttle, except now you can actually stop the car! Progress! 😎 
