@@ -6,7 +6,7 @@ Establishing a separate CAN bus is pretty simple stuff. CAN is a simple 2-wire b
 
 If you go with carloop you'll have to get the CAN hitch as well (this is where we would attach the 2 wires for our can bus). If you go with Canable you'll have to use the candlelight gs_usb firmware and re-flash it so it's supported directly and NOT through socketcan (their socketcan implementation is very buggy). However with the gs_usb firmware it works like a dream.
 
-TODO: Add image of "bus"
+![My can bus](https://raw.githubusercontent.com/frk2/opencaret/gh-pages/img/can/canbusclose.jpg)
 
 Getting these two to work is left as an exercise to the reader! I assume you can bring them up as interface 'can0'. The LEDs on both of them would blink indicating they are receiving information. Establishing the bus as as simple as connecting CANL and CANH (low voltage and high voltage) to the correct terminal on the other side.
 
