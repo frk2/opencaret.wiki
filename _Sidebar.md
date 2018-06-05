@@ -6,3 +6,4 @@
         * [Brakes](https://github.com/frk2/opencaret/wiki/Brakes)
         * [Steering](https://github.com/frk2/opencaret/wiki/Steering)
     * [Control CAN](https://github.com/frk2/opencaret/wiki/Control+Can)
+    * [E-Stop Canister](https://www.mouser.com/ProductDetail/642-A02ESI3B101IX0)
