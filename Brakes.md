@@ -23,9 +23,9 @@ Using the pin numbering on the connector itself (not kia's) this becomes:
 * Pin 1: GND
 * Pin 2: GND
 * Pin 3: 5V
-* Pin 4: SIG
+* Pin 4: SIGA
 * Pin 5: 5V
-* Pin 6: SIG
+* Pin 6: SIGB
 
 Wire up your Y connector using the brake part of this schematic (had to dig this up on oscc too):
 ![OSCC EV Schematic](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/system/system_schematic_ev.png)
