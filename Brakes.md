@@ -30,7 +30,7 @@ Using the pin numbering on the connector itself (not kia's) this becomes:
 Wire up your Y connector using the brake part of this schematic (had to dig this up on oscc too):
 ![OSCC EV Schematic](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/system/system_schematic_ev.png)
 
-TODO: Make sure OSCC dia color coding matches the 2016 kia soul
+The color coding for the brake DID match the one on my kia soul, so thats another way to check you have wired everything correctly.
 
 ## Bench testing
 Brakes are hard to bench test but the theory of operation is principally the same as throttle. WIP
