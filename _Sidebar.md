@@ -6,4 +6,4 @@
         * [Brakes](https://github.com/frk2/opencaret/wiki/Brakes)
         * [Steering](https://github.com/frk2/opencaret/wiki/Steering)
     * [Control CAN](https://github.com/frk2/opencaret/wiki/Control+Can)
-    * [E-Stop Canister](https://github.com/frk2/opencaret/wiki/E-Stop+Canister)
+    * [E-Stop Canister](https://github.com/frk2/opencaret/wiki/EStop+Canister)
