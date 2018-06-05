@@ -19,6 +19,14 @@ Brake pinout is as follows given by this friendly kiatechinfo schematic:
 
 Kia schematics number things in a weird way and this **WILL NOT CORRESPOND** with the numbers on your connector. The schematic labels the pins when you are looking at the receptacle from the ecu (a notch is there to guide you).
 
+Using the pin numbering on the connector itself (not kia's) this becomes:
+* Pin 1: GND
+* Pin 2: GND
+* Pin 3: 5V
+* Pin 4: SIG
+* Pin 5: 5V
+* Pin 6: SIG
+
 Wire up your Y connector using the brake part of this schematic (had to dig this up on oscc too):
 ![OSCC EV Schematic](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/system/system_schematic_ev.png)
 
