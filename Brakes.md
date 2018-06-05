@@ -14,6 +14,17 @@ Ballenger is still working on getting a mating connector for the brakes - so for
 
 ![Brake Y connector hack](https://github.com/frk2/opencaret/blob/gh-pages/img/Brakematinghack.jpg)
 
+Brake pinout is as follows given by this friendly kiatechinfo schematic:
+![Brake PS Pinout](https://github.com/frk2/opencaret/blob/gh-pages/img/BrakePS%20Pinout.png)
+
+Kia schematics number things in a weird way and this **WILL NOT CORRESPOND** with the numbers on your connector. The schematic labels the pins when you are looking at the receptacle from the ecu (a notch is there to guide you).
+
+Wire up your Y connector using the brake part of this schematic (had to dig this up on oscc too):
+![OSCC EV Schematic](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/system/system_schematic_ev.png)
+
+TODO: Make sure OSCC dia color coding matches the 2016 kia soul
+
 ## Bench testing
+Brakes are hard to bench test but the theory of operation is principally the same as throttle. WIP
 
 ## Deployment
