@@ -4,4 +4,4 @@ The end result after doing everything detailed here:
 
 [![Great Success!](http://img.youtube.com/vi/_MvwWrbWzgU/0.jpg)](http://www.youtube.com/watch?v=_MvwWrbWzgU)
 
-Use the sidebar to navigate. The idea is to gain control of Throttle, Brake and Steering systematically.
+Use the sidebar to navigate. The idea is to gain control of Throttle, Brake and Steering systematically. Throttle is easiest since its the easiest to bench test and get familiar with how OSCC works.
