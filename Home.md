@@ -31,7 +31,7 @@ How a self driving car is put together is kind of a mystery for many and a lot o
 
 
 ## How can I help
-By helping wire the car or pushing code! To see what I'm currently working on checkout the team's [Trello Board](https://trello.com/opencaret)
+By helping wire the car or pushing code! To see what I'm currently working on checkout the team's [Project page](https://github.com/frk2/opencaret/projects)
 
 Broadly speaking the main parts to getting this on the road are:
 
