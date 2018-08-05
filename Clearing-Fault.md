@@ -15,7 +15,7 @@ The most common hard reset happens when overvoltage detected for MDPS detected. 
 We recommend users not to modify the `vehicles` param from the OSCC. Unless you want to risk and already know the min-max voltages for your own specific vehicle (Prius could be a good candidate) and decoded the DAC voltages accurately. Most of the time, the ECU will detect the requested value range set properly. If errors occur, the ECU will throw hard fault/ DTC Code.
 
 
-**## Tools**
+** ### Tools**
 
 1. https://www.amazon.com/Launch-Creader-9081-Diagnostic-Programming/dp/B01MYGCI5N/ref=sr_1_10?ie=UTF8&qid=1533405193&sr=8-10&keywords=launch+creader
 
@@ -26,6 +26,12 @@ We recommend users not to modify the `vehicles` param from the OSCC. Unless you 
 4. DriveKit Polsync comes with this
 https://www.amazon.com/Launch-Diagnostic-Functions-Transmission-Diagnoses/dp/B07DF9WR7G/ref=dp_ob_title_auto
 
+### Steps to debug MDPS Hard Fault
+
+Hard reset command for Steering:  
+1. Run cansniffer can0 -c to verify you see CAN messages
+2. Run cansend can0 7D4#0314FF0000000000
+3. Connect 9081 and select "Steering Angle Reset"
 
 Follow the procedure below for clearing out the hard fault/DTC:
 
