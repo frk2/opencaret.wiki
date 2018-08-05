@@ -7,3 +7,4 @@
         * [Steering](https://github.com/frk2/opencaret/wiki/Steering)
     * [Control CAN](https://github.com/frk2/opencaret/wiki/Control+Can)
     * [E-Stop Canister](https://github.com/frk2/opencaret/wiki/EStop+Canister)
+* [Clearing Faults](https://github.com/frk2/opencaret/wiki/Clearing+Fault)
