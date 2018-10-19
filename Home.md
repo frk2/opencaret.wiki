@@ -6,6 +6,14 @@ Opencaret is a fully opensource/opendata modern highway autopilot system. Think 
 - Opensource and opendata. Theres much to learn here and hiding trade secrets does not foster innovation.
 - Make car(s) available for experimentation. Make everything including the vehicle available for experimentation with no strings attached. This is to foster a collaborative environment where researchers/engineers/students can test out ideas in a safe space.
 
+## Current status
+As of 18/10/18 the following stuff is operational:
+- The car is fully drive by wire capable
+- A radar has been installed and wired up front
+- A MPC based velocity planner is correctly working
+- Lead detection of car in front is working
+
+
 ## Approach
 I'm taking the fastest approach to having a working solution which involves getting a Kia Soul EV and putting a drive-by-wire kit on it using [Polysync's OSCC](https://github.com/PolySync/oscc).
 
