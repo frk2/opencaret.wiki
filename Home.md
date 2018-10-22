@@ -7,11 +7,7 @@ Opencaret is a fully opensource/opendata modern highway autopilot system. Think 
 - Make car(s) available for experimentation. Make everything including the vehicle available for experimentation with no strings attached. This is to foster a collaborative environment where researchers/engineers/students can test out ideas in a safe space.
 
 ## Current status
-As of 18/10/18 the following stuff is operational:
-- The car is fully drive by wire capable
-- A radar has been installed and wired up front
-- A MPC based velocity planner is correctly working
-- Lead detection of car in front is working
+For the Latest take a look at the [Status Page](https://github.com/frk2/opencaret/wiki/Current-status)
 
 
 ## Approach
