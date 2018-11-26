@@ -19,19 +19,25 @@ Mainly, we are going to remove the whole crash pad lower pad. Follow the steps b
 
 ### Step 1 Remove Side Trim
 * Remove scuff Trim
+
 ![](https://i.imgur.com/aCJMCzh.gif)
 * Remove hood latch use the screwdriver (Use 6mm hex bit to press the center until the handle easily pulls off the post)
+
 ![](https://i.imgur.com/Uy59rry.gif)
 * Remove the front door body side weatherstrip and remove the cowl side trim
+
 ![](https://i.imgur.com/TOWmubr.gif)
 
 ### Step 2 Remove Crash pad Side Cover
+
 ![](https://i.imgur.com/gWsXOea.gif)
 
 ### Step 3 Remove Crash pad Lower panel
+
 ![](https://i.imgur.com/URYpbnO.gif)
 
 ### Step 4 Take off the OBD Port
+
 ![](https://i.imgur.com/oyRFsGc.gif)
 
 
