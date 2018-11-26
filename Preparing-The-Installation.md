@@ -45,5 +45,5 @@ If everything goes right and we follow the instruction, you should start see the
 
 ![](https://i.imgur.com/2NNw6Ef.jpg)
 
-##Congratulations, this is the end of Preparation step. Now we are ready to hook up the modules.
+## Congratulations, this is the end of Preparation step. Now we are ready to hook up the modules.
 
