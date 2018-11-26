@@ -1,4 +1,9 @@
 
+## Overview
+Above all the three modules of Drive By Wire system, Throttle is the easiest way to implement. We suggest you to implement the throttle first before you'll move on to the next step (steering, brake, shift, blinkers, horn, etc).
+
+
+
 ## OSCC
 This wiki assumes you are familiar with everything detailed on the [OSCC Wiki](https://github.com/PolySync/oscc/wiki/Hardware-Throttle)
 
