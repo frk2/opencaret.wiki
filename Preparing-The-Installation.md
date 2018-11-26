@@ -8,7 +8,7 @@ Before we need get to the modules installation, we will need to prepare the car.
 
 ## Crash Pad Lower Panel
 
-[manual1.gif]
+![](https://i.imgur.com/CQvkX3q.gif)
 
 Mainly, we are going to remove the whole crash pad lower pad. Follow the steps below to remove the 2015/2016 Soul EV Crash Pad Lower Panel.
 
