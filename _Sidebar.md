@@ -1,6 +1,7 @@
 * [Home](https://github.com/frk2/opencaret/wiki)
 * [Blog](https://medium.com/opencaret)
 * [Drive by wire installation](https://github.com/frk2/opencaret/wiki/Drive-by-wire-Installation)
+    * [Preparing The Installation](https://github.com/frk2/opencaret/wiki/preparing-the-installation)
     * [OSCC Boards](https://github.com/frk2/opencaret/wiki/OSCC-boards-and-components)
         * [Throttle](https://github.com/frk2/opencaret/wiki/Throttle)
         * [Brakes](https://github.com/frk2/opencaret/wiki/Brakes)
