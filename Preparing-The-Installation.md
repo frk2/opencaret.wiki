@@ -40,4 +40,10 @@ Mainly, we are going to remove the whole crash pad lower pad. Follow the steps b
 
 ![](https://i.imgur.com/oyRFsGc.gif)
 
+## Close Up 
+If everything goes right and we follow the instruction, you should start see the MDPS, Access to the brake pedal, and accel pedal.
+
+![](https://i.imgur.com/2NNw6Ef.jpg)
+
+##Congratulations, this is the end of Preparation step. Now we are ready to hook up the modules.
 
