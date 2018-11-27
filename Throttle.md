@@ -17,9 +17,23 @@ A relay is used to switch the input of the ETC microprocessor from the stock ped
 * [APS Plug](https://www.bmotorsports.com/shop/product_info.php/products_id/3442)
 * 18G AWG Automotive wiring
 
-## APS Pinout
+## Original APS Schematic on the Soul EV
+
+![](https://i.imgur.com/oFcik6h.jpg)
+
+As you can see that the APS1 and APS2 are connected to the EPCU straight to the Accel pedal position. The Accel Pedal position is already drive-by-wire from stock so it sends a voltage throttle command without any mods. We will try to spoof this signal with the throttle module.
+
+* Layout of APS Pinout can be followed below:
 
 ![APS Pinout](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/throttle_module/aps_wiring.png)
+
+## Installing the throttle
+
+* Step 1
+* Step 2
+* Step 3
+* Step 4
+
 
 The Y-Connector you make needs to look like this:
 
