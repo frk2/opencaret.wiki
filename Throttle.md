@@ -46,22 +46,20 @@ Keep in mind the APS2 is SIG HIGH and APS1 is SIG LO. The throttle harness shoul
 
 * Step 3
 
+Connect the power unit with the emergency stop power bus.
+   
 * Step 4
 
+Wire the module to the Gateway Module Control CAN bus.
 
 ## Bench testing
-The accelerator pedal is very easy to simply remove from the car. I would recommend you do this since its super simple to bench test this one pedal and get used to how things are.
+The accelerator pedal is very easy to simply remove from the car. We would recommend you do this since its super simple to bench test this one pedal and get used to how things are.
 
 ![Bench testing the throttle](https://raw.githubusercontent.com/frk2/opencaret/gh-pages/img/ThrottleY.jpg)
 
-Heres the tricky part when trying to test this setup: The APS needs a 5V source to operate. The OSCC boards have a voltage regulator which provides the arduino 5v (from 12v). The simplest way to get this while sharing GND with your throttle board is to solder a wire to the 5V pinout on the arduino pin header. Use this and the GND on the phoenix connectors to feed in power to the 4 pins of the APS. Connect the other 2 pins to throttle. There are two separate high and low voltage pins make sure you connect them correctly (and remember the color coding on the OSCC wiki diagrams is incorrect for atleast some cars!)
+The APS needs a 5V source to operate. We can use external 5V DC power supply rated at 300 mA to power the APS for testing. Other method is using the Arduino 5V from the shield. Both pin 4 and 5 from EPCU APS need 5V to power APS1 and APS2 (Please refer to the Kia schematic).
 
-Attach this board to your favorite Can to USB convertor. You should immediately start seeing Throttle reports. See [Can Control](https://github.com/frk2/opencaret/wiki/Control-Can)
+Attach throttle board to your favorite Can to USB convertor. You should immediately start seeing Throttle reports. See [Can Control](https://github.com/frk2/opencaret/wiki/Control-Can)
 
-If you haven't already, using joystick commander you should be able to send a 'enable' message and turn the throttle board on. You should hear the relay's audibly click and the red LED next to the relay come on. If this happens GREAT SUCCESS! 
-
-If you are still uncertain about connecting a board to your car's throttle system like I was you can make sure the voltages on the output side match roughly the values from the APS. As you press on right trigger on your controller, you'll see both the output signals to rise. 
-
-## Deployment
-If the bench test works theres no reason why it wont work in your car! The car's ECU will provide 5V and you must tap 12v from the cigarette lighter or the OBD2 connector so that ground is shared. Using a separate battery to power your OSCC boards WILL NOT WORK!. Find a safe place and test it out! 
+### Throttle installation ends up here. Now it's time to get a cup of coffee and ready for the next step.
 
