@@ -29,17 +29,25 @@ As you can see that the APS1 and APS2 are connected to the EPCU straight to the 
 
 ## Installing the throttle
 
-* Step 1
-* Step 2
-* Step 3
-* Step 4
+* Step 1 Locate the Accel Pedal Position Sensor
+
+![](https://i.imgur.com/8A9mCzC.jpg)
 
 
-The Y-Connector you make needs to look like this:
+* Step 2 Disconnect the Pedal Position Sensor and Connect the Throttle cabling
+
+Follow the diagram below for the connection
 
 ![Y connector](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/throttle_module/throttle_diagram.png)
 
-Note: On my 2016 Kia Soul EV the color of the wiring no longer matches, but the pinouts is the same.
+Keep in mind the APS2 is SIG HIGH and APS1 is SIG LO. The throttle harness should not follow and match the color coding scheme on the throttle diagram. The pinouts stay the same as follow.
+
+![](https://i.imgur.com/EaV0Me2.jpg)
+
+* Step 3
+
+* Step 4
+
 
 ## Bench testing
 The accelerator pedal is very easy to simply remove from the car. I would recommend you do this since its super simple to bench test this one pedal and get used to how things are.
