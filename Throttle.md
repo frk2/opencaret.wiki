@@ -1,24 +1,23 @@
-
 ## Overview
 Above all the three modules of Drive By Wire system, Throttle is the easiest way to implement. We suggest you to implement the throttle first before you'll move on to the next step (steering, brake, shift, blinkers, horn, etc).
 
+## Sensor Interface Module
 
+The ETC system can be controlled by removing the accelerator position sensor (APS) input to the ETC microprocessor and injecting spoofed position values. The pedal position sensor uses redundant position sensors that both output analog signals. The full range of sensor position values correlate to the full range of throttle from "closed throttle" to "wide open throttle." By injecting the two spoofed position sensor values the throttle can be controlled.
 
-## OSCC
-This wiki assumes you are familiar with everything detailed on the [OSCC Wiki](https://github.com/PolySync/oscc/wiki/Hardware-Throttle)
+The Kia ECU implements fault detection on the accelerator pedal position sensor by detecting discontinuities in the analog signals coming from the sensors. If any discontinuities appear the car will go into a fault state, with the symptom of having the mapping of the accelerator pedal greatly reduced. To overcome this the new throttle microprocessor will interpolate between the sensor position values and the spoofed values before sensing spoofed positions.
 
-## BOM
-[All Board BOMS](https://docs.google.com/spreadsheets/d/17XYKf66g3194c76FXC2jgOLxLVx6NxTcLJDDG6sa3j4/edit#gid=0)
+A relay is used to switch the input of the ETC microprocessor from the stock pedal position sensor and the spoofed positions.
+
+![](https://i.imgur.com/PmUDuiw.jpg)
 
 ## Cable harness
-The folks at ballenger motorsports are super nice and hooked me up with amazing cables and pins. The one to use for throttle (Plug + mating connector) are:
 
 * [APS Receptacle](https://www.bmotorsports.com/shop/product_info.php/products_id/3438)
 * [APS Plug](https://www.bmotorsports.com/shop/product_info.php/products_id/3442)
+* 18G AWG Automotive wiring
 
-Don't forget to pickup some 18Ga wiring from those guys as well. You can have them mix and match colors so you can produce a nice color coded Y cable.
-
-For some reason the OSCC wiki is currently being overhauled so this crucial image is no longer visible - but you can dig it out by cloning the wiki. You can also get these schematics by paying kiatechinfo. Your APS pinout looks like this:
+## APS Pinout
 
 ![APS Pinout](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/throttle_module/aps_wiring.png)
 
@@ -26,7 +25,7 @@ The Y-Connector you make needs to look like this:
 
 ![Y connector](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/throttle_module/throttle_diagram.png)
 
-Note: On my 2016 Kia Soul EV the color of the wiring no longer matches, but the pinout is the same.
+Note: On my 2016 Kia Soul EV the color of the wiring no longer matches, but the pinouts is the same.
 
 ## Bench testing
 The accelerator pedal is very easy to simply remove from the car. I would recommend you do this since its super simple to bench test this one pedal and get used to how things are.
