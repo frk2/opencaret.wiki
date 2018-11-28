@@ -1,20 +1,23 @@
 
-## OSCC Board
-This wiki assumes you are familiar with everything detailed on the [OSCC Wiki](https://github.com/PolySync/oscc/wiki/Hardware-Throttle)
+## Overview
+The brake is going to be your next modification. The brake module for Kia SOUL EV Brake consists of two parts. The first part is the actual PDT and PDF signals spoof and the second part is the brake light switch. Before we proceed with the modification, it is always good to understand the brake mechanism in Kia Soul EV.
 
-## BOM
-[All Board BOMS](https://docs.google.com/spreadsheets/d/17XYKf66g3194c76FXC2jgOLxLVx6NxTcLJDDG6sa3j4/edit#gid=120139621)
+## Brake Pedal
+
+![](https://i.imgur.com/oXLA9Qv.gif)
+
+To modify the brake pedal, we will disconnect the Brake pedal stroke sensor (1) and Stop light switch (2). We will spoof the signal between with the brake module.
 
 ## Cable harness
 Ballenger motorsports again, with these connectors:
 * [Brake Receptacle](https://www.bmotorsports.com/shop/product_info.php/products_id/4294)
 * [Brake Mating Pins](https://www.bmotorsports.com/shop/product_info.php/products_id/3303)
 
-Ballenger is still working on getting a mating connector for the brakes - so for now im just using the correct pins and have inserted pins in the factory receptacle in order to be able to use it. 
+
 
 ![Brake Y connector hack](https://github.com/frk2/opencaret/blob/gh-pages/img/Brakematinghack.jpg)
 
-Brake pinout is as follows given by this friendly kiatechinfo schematic:
+## Brake Pedal Pinout
 ![Brake PS Pinout](https://github.com/frk2/opencaret/blob/gh-pages/img/BrakePS%20Pinout.png)
 
 Kia schematics number things in a weird way and this **WILL NOT CORRESPOND** with the numbers on your connector. The schematic labels the pins when you are looking at the receptacle from the ecu (a notch is there to guide you).
