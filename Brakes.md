@@ -55,7 +55,7 @@ The color coding for the brake DID match the one on KIA Soul, so that is another
 
 ![](https://i.imgur.com/NkLyn4b.jpg)
 
-![](https://imgur.com/a/4Z9JNbL)
+![](https://i.imgur.com/EyKGEpO.jpg)
 
 ## Bench testing
 
