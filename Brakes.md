@@ -28,14 +28,20 @@ Ballenger motorsports again, with these connectors:
 
 ![Brake Y connector hack](https://github.com/frk2/opencaret/blob/gh-pages/img/Brakematinghack.jpg)
 
-* Step 3 
 
 ## Brake Pedal Pinout
+
+As we see below, the VCM sends the PDT and PDF signals just to mimic the human pedal stroke. These are voltage controlled value. The Soul Brake pedal sends the command to the Integrated Braking Unit (IBAU) which sends the actual pressure (Pressure Sensor) to the brake solenoids.
+
+![](https://i.imgur.com/KUgPcgC.jpg)
+
+Below is the Brake Pedal Pinout:
+
 ![Brake PS Pinout](https://github.com/frk2/opencaret/blob/gh-pages/img/BrakePS%20Pinout.png)
 
-Kia schematics number things in a weird way and this **WILL NOT CORRESPOND** with the numbers on your connector. The schematic labels the pins when you are looking at the receptacle from the ecu (a notch is there to guide you).
+The schematic labels the pins when you are looking at the receptacle from the IBAU 
 
-Using the pin numbering on the connector itself (not kia's) this becomes:
+Using the pin numbering on the connector itself and this becomes:
 * Pin 1: GND
 * Pin 2: GND
 * Pin 3: 5V
@@ -43,13 +49,14 @@ Using the pin numbering on the connector itself (not kia's) this becomes:
 * Pin 5: 5V
 * Pin 6: SIGB
 
-Wire up your Y connector using the brake part of this schematic (had to dig this up on oscc too):
-![OSCC EV Schematic](https://raw.githubusercontent.com/wiki/PolySync/oscc/images/system/system_schematic_ev.png)
+The color coding for the brake DID match the one on KIA Soul, so that is another way to check you have wired everything correctly.
 
-The color coding for the brake DID match the one on my kia soul, so thats another way to check you have wired everything correctly.
+## Stop Lamp Switch
+
+![](https://i.imgur.com/NkLyn4b.jpg)
+
+![](https://imgur.com/a/4Z9JNbL)
 
 ## Bench testing
-Brakes are hard to bench test but the theory of operation is principally the same as throttle. I tested this in the car since taking the brake pedal out is quite a bit of work (i tried!). So hook the pedal up to the oscc and provide it 5V and GND using the board and it should come to life. You should be able to use joystick commander to send a 'enable' to the brake and it should click. I then measured the output voltages on the board to make sure they correspond to what the brake pedal outputs. These voltage ranges are documented on the OSCC wiki for reference.
 
-## Deployment
-Same as throttle, except now you can actually stop the car! Progress! 😎 
+Brakes are hard to bench test but the theory of operation is similar to the throttle. Tested this in the car since taking the brake pedal out is quite a bit of work. So hook the pedal up to the oscc and provide it 5V and GND using the board and it should come to life. You should be able to use joystick commander to send a 'enable' to the brake and it should click. Measure the output voltages on the board to make sure they correspond to what the brake pedal outputs. These voltage ranges are documented on the OSCC wiki for reference.
