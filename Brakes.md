@@ -1,6 +1,6 @@
 
 ## Overview
-The brake is going to be your next modification. The brake module for Kia SOUL EV Brake consists of two parts. The first part is the actual PDT and PDF signals spoof and the second part is the brake light switch. Before we proceed with the modification, it is always good to understand the brake mechanism in Kia Soul EV.
+The brake is going to be your next modification. The brake module for Kia SOUL EV Brake consists of two parts. The first part is the actual PDT and PDF signals spoof and the second part is the brake light switch. 
 
 ## Brake Pedal
 
@@ -8,14 +8,27 @@ The brake is going to be your next modification. The brake module for Kia SOUL E
 
 To modify the brake pedal, we will disconnect the Brake pedal stroke sensor (1) and Stop light switch (2). We will spoof the signal between with the brake module.
 
+## Brake Module / Vehicle Control Module (VCM)
+Since the brake on the Soul EV is regen brake and electronically controlled, we won't perform any modification similar to Soul Petrol. The VCM controls the open and closing stroke sensor for the braking as well with Normally Open (NO) and Normally Closed (NC) relays for the brake light switch. 
+
+![](https://i.imgur.com/kljUFXB.jpg)
+
 ## Cable harness
 Ballenger motorsports again, with these connectors:
 * [Brake Receptacle](https://www.bmotorsports.com/shop/product_info.php/products_id/4294)
 * [Brake Mating Pins](https://www.bmotorsports.com/shop/product_info.php/products_id/3303)
 
+## Installation
 
+* Step 1 Remove the brake pedal stroke sensor and stop light switch
+
+![](https://i.imgur.com/NzKZOAL.gif)
+
+* Step 2 Install the VCM Connector for the pedal stroke and stop light switch
 
 ![Brake Y connector hack](https://github.com/frk2/opencaret/blob/gh-pages/img/Brakematinghack.jpg)
+
+* Step 3 
 
 ## Brake Pedal Pinout
 ![Brake PS Pinout](https://github.com/frk2/opencaret/blob/gh-pages/img/BrakePS%20Pinout.png)
