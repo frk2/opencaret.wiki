@@ -1,4 +1,4 @@
-Opencaret is a fully opensource/opendata modern highway autopilot system. Think of it like Tesla autopilot but for regular cars.
+Opencaret is a fully opensource/opendata modern highway autopilot system. Think of it like Tesla autopilot but for regular cars (and opensource!)
 
 ## Broad goals
 - True L3 capability on highways, even on segments where road markings are unclear. Should be able to trust the system to do the right thing.
