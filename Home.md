@@ -46,7 +46,7 @@ Broadly speaking the main parts to getting this on the road are:
 5. Mapping and localization to popular highways using RTK-GPS + orbslam2 + depth camera 
 6. Centralized real-time highway lane closure inference
 
-You can also join our [Slack Team](https://join.slack.com/t/opencaret/shared_invite/enQtMzU1OTQ2NjY0MTgyLTlhY2JmYTlkYTg4ZGIyNDYzMjFhNWMxNjlmZGFiYTI1MTIyZjA0ODNhMzI5ZDUxYTQ3MWFjYWQ0YzQxZGE1ZjA)
+You can also join our [Slack Team](https://join.slack.com/t/opencaret/shared_invite/enQtODI0MTY3NzA4MzY4LTcwYmUzNWU0MWQ0NDYzMmI4ZWNlMzZhN2U4ZTViYzMxNDA1MTQyY2NjNmQ3Yzg1NjgwMWQ4MTQzMDgzN2I4Zjk)
 
 Feel free to email me as well!
 
